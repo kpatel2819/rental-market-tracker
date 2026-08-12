@@ -1,7 +1,7 @@
 from extract import extract_listings
 from transform import transform_listings
 from load import load_clean, get_engine
-from load import load_listings, load_price_history
+from load import load_listings, load_price_history, update_nearby_comparisons
 import pandas as pd # pyright: ignore[reportMissingModuleSource]
 
 def run_pipeline():
@@ -12,6 +12,7 @@ def run_pipeline():
     load_listings(clean_df, engine)
     load_price_history(clean_df, engine)
     load_clean(clean_df, engine)
+    update_nearby_comparisons(engine)
 
     print("pipeline complete")
 

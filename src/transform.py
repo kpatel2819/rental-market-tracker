@@ -25,7 +25,7 @@ def transform_listings(df : pd.DataFrame) -> pd.DataFrame:
    df = df[['listing_id', 'formatted_address', 'city', 'state', 'county', 
           'zip_code', 'property_type', 'bedrooms', 'bathrooms', 
           'square_footage', 'lot_size', 'status', 'price', 
-          'price_per_sqft']]
+          'price_per_sqft', 'latitude', 'longitude']]
    return df
 
 
